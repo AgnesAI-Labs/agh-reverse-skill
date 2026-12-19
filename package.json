@@ -1,0 +1,49 @@
+{
+  "name": "agh-reverse-skill",
+  "version": "1.2.2",
+  "description": "Complete reverse-skill (88 bundled skills) for AGH — authorized reverse engineering, pentesting and security research skill pack.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "skills",
+    "CTF-Sandbox-Orchestrator",
+    "LICENSE",
+    "DISCLOSURE",
+    "README.md"
+  ],
+  "license": "MIT",
+  "contentPolicy": {
+    "class": "dual-use"
+  },
+  "keywords": [
+    "reverse-engineering",
+    "pentest",
+    "security-research",
+    "ctf",
+    "skill"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=20.0.0"
+  },
+  "agnes": {
+    "provides": [
+      "skills"
+    ],
+    "plugins": [
+      {
+        "export": "apply",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ]
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhicoc/reverse-skill.git"
+  }
+}

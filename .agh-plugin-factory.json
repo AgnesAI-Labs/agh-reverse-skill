@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-reverse-skill",
+  "version": "1.2.2",
+  "canonicalId": "npm:@dhicoc/dsh-reverse-skill@1.2.2",
+  "originRepo": "dhicoc/dsh-reverse-skill",
+  "sourceDigest": "sha256:7d08cbf31455f5e16b18c7dd8b34f4b6213152b0a97371c4e743eb34bb7722db",
+  "candidateDigest": "sha256:1e2031abdd1328f945b04da701d5eac04b44f2875993f1915db72561f9c93ddc",
+  "updatedAt": "2026-12-19T10:04:12.796Z"
+}
